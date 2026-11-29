@@ -1,12 +1,10 @@
 import { Outlet } from "react-router";
-import ThemeCss from "../components/ThemeCss/ThemeCss";
-import ImageMask from "../components/ImageMask/ImageMask";
+import NavBar from "../components/NavBar/NavBar";
 
 export default function Layout() {
   return (
-    <div>
-        <ImageMask/>
-        <ThemeCss/>
+    <div className="pt-70">
+        <NavBar/>
         <Outlet />
     </div>
   )
