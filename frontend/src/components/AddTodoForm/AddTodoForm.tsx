@@ -3,7 +3,7 @@ import { addTodo } from "../../services/todoService";
 import { editingTodoAtom, isAddingTodoAtom, todoDescriptionAtoms, todosAtom, todoTitleAtom } from "../../atoms/todoAtom";
 import ThemeCss from "../ThemeCss/ThemeCss";
 
-export default function AddTodForm() {
+export default function AddTodoForm() {
   const [todos, setTodos] = useAtom(todosAtom);
   const [newTodoTitle, setNewTodoTitle] = useAtom(todoTitleAtom);
   const [newTodoDescription, setNewTodoDescription] = useAtom(todoDescriptionAtoms);
@@ -42,7 +42,6 @@ export default function AddTodForm() {
             <h1>List</h1>
           </div>
 
-          <ThemeCss/>
 
           <button
             className="btn btn-primary"
@@ -56,6 +55,7 @@ export default function AddTodForm() {
         </header>
 
         {isAddTodo && (
+          <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4">
           <div className="todo-add-form">
             <h2>Add New Todo</h2>
 
@@ -94,8 +94,10 @@ export default function AddTodForm() {
               CANCEL
             </button>
           </div>
+          </div>
         )}
       </div>
     </div>
+    
   );
 }

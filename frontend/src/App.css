@@ -5,6 +5,7 @@
 }
 
 .todo-grid {
+  align-items: start;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: var(--spacing-md);
@@ -12,7 +13,10 @@
 
 .todo-header {
   color: white;
-  text-shadow:0 0 10px rgb(248, 245, 248), 0 0 15px purple, 0 0 25px black;
+  text-shadow:
+    0 0 10px rgb(248, 245, 248),
+    0 0 15px purple,
+    0 0 25px black;
   font-size: 10px;
 
   display: flex;
@@ -22,36 +26,42 @@
   margin-bottom: var(--spacing-xl);
 }
 
-.todo-header h1{
+.todo-header h1 {
   display: flex;
   flex-direction: column;
   align-items: end;
 }
 
 .todo-card {
- display: flex;
- flex-direction: column;
- gap: var(--spacing-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
 
- padding: var(--spacing-lg);
+  padding: var(--spacing-lg);
+  background: linear-gradient(
+    to bottom,
+    white,
+    rgb(125, 76, 124),
+    white,
+    rgb(62, 42, 66)
+  );
 
- background-color: var(--color-surface);
- color: var(--colore-text);
+  color: #745468ce;
+  text-shadow: -1px -1px 1px #ebe7ea, 0 0 10px rgba(68, 27, 79, 0.986);
+  align-items: center;
 
- border: 1px solid var(--color-border);
- border-radius: 8px;
- box-shadow: 2px 4px 16px rgba(0, 0, 0, 0.655);
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  box-shadow: 2px 4px 16px rgba(0, 0, 0, 0.655);
 
- transition: transform 01s ease;
- cursor: auto;
-
+  transition: transform 01s ease;
+  cursor: auto;
 }
 
 .todo-card:hover {
   transform: scale(1.03);
   cursor: auto;
 }
-
 
 .todo-action {
   display: flex;
@@ -92,8 +102,6 @@
     background-color 0.2s ease,
     transform 0.2s ease,
     box-shadow 0.2s ease;
-
-    box-shadow: 0 0 8px rgb(242, 234, 243);
 }
 
 /* ==================
@@ -125,17 +133,21 @@ HOVER STATES
 ==================*/
 
 .btn-primary:hover {
- background: linear-gradient(purple, white, rgb(115, 32, 115), lightblue);
+  background: linear-gradient(purple, white, rgb(115, 32, 115), lightblue);
 }
 
 .btn-secondary:hover {
   background-color: #00ffb7;
-  box-shadow: 0 0 10px  #00ffb7, 0 0 15px white;
+  box-shadow:
+    0 0 10px #00ffb7,
+    0 0 15px white;
 }
 
 .btn-danger:hover {
   background-color: #ff0066;
-  box-shadow: 0 0 10px #ff0066, 0 0 15px white;
+  box-shadow:
+    0 0 10px #ff0066,
+    0 0 15px white;
 }
 
 /* ===============
@@ -143,7 +155,7 @@ FOCUS STATE
 =================*/
 
 .btn:focus-visible {
-  outline: 3px solid var(--color-primary );
+  outline: 3px solid var(--color-primary);
   outline-offset: 3px;
 }
 
@@ -160,7 +172,7 @@ DISABLED STATE
 INPUT BASE
 =============== */
 
-.input{
+.input {
   width: 100%;
   padding: 10px 12px;
 
@@ -173,8 +185,9 @@ INPUT BASE
   font-size: 14px;
   font-family: inherit;
 
-  transition: border-color 0.2s ease,
-              box-shadow 0.2s ease;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
 }
 
 /* Placeholder */
@@ -194,7 +207,7 @@ INPUT BASE
 /* Disabled */
 
 .input:disabled {
-  background-color: #EEEEEE;
+  background-color: #eeeeee;
   cursor: not-allowed;
 }
 
@@ -216,12 +229,12 @@ ADD TODO FORM CSS CLASS
   border: 1px solid #ccc;
   border-radius: 12px;
 
-  background: linear-gradient( lightblue, purple);
+  background: linear-gradient(lightblue, purple);
   color: white;
-  box-shadow: 
-  0 0 5px lightblue,
-  0 0 10px purple,
-  0 0 15px white;
+  box-shadow:
+    0 0 5px lightblue,
+    0 0 10px purple,
+    0 0 15px white;
 }
 
 .todo-add-form h2 {
@@ -248,23 +261,20 @@ ADD TODO FORM CSS CLASS
   font-size: 15px;
   color: var(--color-primary);
   opacity: 0.5;
-  
 }
 
 .todo-add-form .btn {
   width: 100%;
   padding: 10px;
-  transition:box-shadow 0.3s ease, transform 0.9s ease;
-
-  
+  transition:
+    box-shadow 0.3s ease,
+    transform 0.9s ease;
 }
 
 .todo-add-form .btn:hover {
   transform: perspective(800px) scale(1.04);
-  box-shadow: 0 0 10px white, 0 0 25px purple;
+  box-shadow:
+    0 0 10px white,
+    0 0 25px purple;
   background: linear-gradient(to bottom, white, purple, lightblue);
 }
-
-
-
-

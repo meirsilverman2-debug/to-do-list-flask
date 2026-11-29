@@ -1,12 +1,13 @@
 import { useEffect} from "react";
 import type { Todo } from "../../types/todo";
 import Spinner from "../Spinner/Spinner";
-import TodoCard from "../TodoCard/TodoCard";
 import { getAllTodos } from "../../services/todoService";
 import { useAtom } from "jotai";
 import { todosAtom } from "../../atoms/todoAtom";
 import { loadingAtom } from "../../atoms/loadingTom";
 import "./todoListDisplay.css"
+import Card from "../Card/Card";
+import TodoEditForm from "../TodoEditForm/TodoEditForm";
 
 export default function TodoListDisplay() {
     const [todos, setTodos] = useAtom(todosAtom);
@@ -33,12 +34,14 @@ export default function TodoListDisplay() {
     
   return (
     <div className="todo-grid">
-
            {loading ? (<Spinner/>) : todos.map((todo: Todo) => (
-            <div  className={ todo.completed ? "dun" : "waiting"} key={todo.id}>
-                <TodoCard todo={todo}/>
-
-            </div>
+            <Card className={`todo-card ${todo.completed ? "dun" : "waiting"}`} key={todo.id}>
+                <h1>{todo.title}</h1>
+                <p>{todo.description}</p>
+                <p>{todo.completed? "Yes": "No"}</p>
+                <TodoEditForm todo={todo}/>
+            </Card>
+           
            ))}
    
     </div>

@@ -1,3 +1,4 @@
+
 import axios from "axios";
 import type { Todo } from "../types/todo";
 
@@ -30,7 +31,7 @@ export async function updateTodo(
 ) {
   const response = await axios.patch(`${API_URL}${todoId}`, updateData);
 
-  return response.data;
+  return response.data.result;
 }
 
 
@@ -38,5 +39,5 @@ export async function updateTodo(
 export async function addTodo(todoData: Omit<Todo, "id">): Promise<Todo> {
   const response = await axios.post(`${API_URL}`, todoData);
   console.log(response)
-  return response.data;
+  return response.data.result;
 }

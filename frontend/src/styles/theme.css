@@ -3,6 +3,11 @@
     COLORS
     ============ */
     /* Main colors*/
+    --color-special-background1: #ece8ee;
+    --color-special-background2: #ab55de;
+    --color-special-background3: #1f043a;
+   
+
     --color-primary:  #BDA6CE;
     --color-secondary:#B4D3D9;
     --color-danger: #9B8EC7;
@@ -39,6 +44,10 @@ Spacing System
 }
 
 .dark {
+    --color-special-background1: #d615ef;
+    --color-special-background2: #771c84;
+    --color-special-background3: #160219;
+   
     --color-primary: #A5A8D0;
     --color-secondary: #D552A3;
     --color-danger: #8E1EA2;
