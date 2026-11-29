@@ -1,11 +1,11 @@
 
 import TodoListDisplay from "../components/TodoListDisplay/TodoListDisplay";
-import AddTodForm from "../components/AddTodoForm/AddTodForm";
+import AddTodoForm from "../components/AddTodoForm/AddTodoForm";
 
 export default function todoListPage() {
   return (
     <div>
-      <AddTodForm />
+      <AddTodoForm />
       <TodoListDisplay />
     </div>
   );

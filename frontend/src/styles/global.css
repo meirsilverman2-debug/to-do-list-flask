@@ -4,7 +4,7 @@
 
 body {
     margin: 0;
-    background-color: var(--color-background);
+    background: radial-gradient(var(--color-special-background1), var(--color-special-background2), var(--color-special-background3));
     color: var(--color-primary);
     font-family: Arial, sans-serif;
 
